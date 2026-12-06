@@ -8,3 +8,6 @@ map("n", "<leader>fb", function() require("snacks").picker.buffers() end, { desc
 map("n", "<leader>fh", function() require("snacks").picker.help() end, { desc = "Help Tags" })
 map("n", "<leader>fk", function() require("snacks").picker.keymaps() end, { desc = "Keymaps" })
 map("n", "<leader>fd", function() require("snacks").picker.diagnostics_buffer() end, { desc = "Diagnostics" })
+map("n", "<leader>fs", function() require("snacks").picker.lsp_symbols() end, { desc = "LSP Symbols" })
+map("n", "<leader>fS", function() require("snacks").picker.lsp_workspace_symbols() end, { desc = "LSP Workspace Symbols" })
+map("n", "<leader>o", function() require("snacks").picker.lsp_symbols({ layout = { preset = "sidebar", preview = false } }) end, { desc = "Symbol Outline" })

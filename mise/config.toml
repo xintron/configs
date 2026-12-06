@@ -58,7 +58,7 @@ qsv = "latest"
 node = "lts"
 python = "latest"
 uv = "latest"
-rust = "latest"
+rust = { version = "latest", components = "rust-analyzer" }
 
 [dotfiles]
 "~/.zshrc" = "~/git/configs/zsh/.zshrc"

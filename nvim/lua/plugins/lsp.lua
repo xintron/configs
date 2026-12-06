@@ -3,5 +3,6 @@ vim.lsp.config('*', {
 })
 
 vim.lsp.enable({
-    "lua_ls"
+    "lua_ls",
+    "rust_analyzer",
 })
