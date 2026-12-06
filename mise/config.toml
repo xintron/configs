@@ -58,6 +58,7 @@ qsv = "latest"
 node = "lts"
 python = "latest"
 uv = "latest"
+rust = "latest"
 
 [dotfiles]
 "~/.zshrc" = "~/git/configs/zsh/.zshrc"
