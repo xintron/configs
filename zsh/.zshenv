@@ -25,11 +25,12 @@ fpath=("$ZSH_CONFIG_DIR/functions" $fpath)
 # Use zsh path array for cleaner management and deduplication
 typeset -aU path
 
-# Prepend important local bins only if they exist
+# Prepend important local bins only if they exist; append mise shims as fallback for non-interactive shells
 path=(
     "$HOME/.local/bin"(N)
     "/snap/bin"(N)
     $path[@]
+    "$XDG_DATA_HOME/mise/shims"(N)
 )
 
 ### Environment & Source
