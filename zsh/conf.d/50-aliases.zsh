@@ -19,6 +19,7 @@ fi
 # Claude Code
 if command -v claude >/dev/null 2>&1; then
     alias cl='claude'
+    alias clh='claude --model haiku'
 fi
 
 # List (Use GNU ls on Linux, gls on macOS if available, else BSD ls)
